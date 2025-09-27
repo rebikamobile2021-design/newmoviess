@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Free Movie Site</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #111; color: #eee; }
+    header { background: #222; padding: 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 24px; }
+    nav a { color: #eee; margin: 0 10px; text-decoration: none; }
+    .movies { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+    .movie { background: #1c1c1c; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+    .movie img { width: 100%; height: auto; }
+    .movie h2 { font-size: 18px; margin: 10px; }
+    .movie iframe { width: 100%; height: 200px; border: none; }
+    footer { text-align: center; padding: 20px; background: #222; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎬 My Free Movie Site</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Reviews</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main class="movies">
+    <div class="movie">
+      <img src="https://via.placeholder.com/400x200.png?text=Movie+Poster" alt="Movie Poster">
+      <h2>Classic Public-Domain Movie</h2>
+      <iframe src="https://archive.org/embed/night_of_the_living_dead" allowfullscreen></iframe>
+      <p style="padding:10px;">This is a free public-domain film. Enjoy legally!<br>
+      <a href="https://archive.org/details/night_of_the_living_dead" target="_blank" style="color:#4CAF50;">Watch/Download on Archive.org</a></p>
+    </div>
+
+    <div class="movie">
+      <img src="https://via.placeholder.com/400x200.png?text=Trailer+Poster" alt="Trailer">
+      <h2>Latest Movie Trailer</h2>
+      <iframe src="https://www.youtube.com/embed/6hB3S9bIaco" allowfullscreen></iframe>
+      <p style="padding:10px;">Official trailer embedded from YouTube.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Free Movie Site | Made with ❤️ | <a href="#" style="color:#4CAF50;">Support Us</a></p>
+  </footer>
+</body>
+</html>
